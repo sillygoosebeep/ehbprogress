@@ -1,0 +1,108 @@
+* {
+    margin-left: 0;
+    box-sizing: border-box;
+}
+
+header {
+    text-align: center;
+    color: white;
+    font-style: italic;
+    font-family: Arial, sans-serif;
+}
+
+header h1{
+    font-family: "Momo Signature", sans-serif;
+    font-style: normal;
+}
+
+body {
+    background-color: #FFD6BA;
+    font-family: "Momo Signature", sans-serif;
+
+}
+
+nav {
+    background-color: #f69e9e;
+    padding: 5px;
+    font-size: calc(1px + 1.25vw);
+}
+
+nav ul {
+    padding-left: 0;
+    list-style: none;
+    text-align: center;
+}
+
+nav li {
+    display: inline;
+    padding: 5px;
+    margin: 2%;
+    border: 2px #a06060;
+    background-color: #f8bebe;
+    border-radius: 12px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+
+main {
+    background-color: #FFF2EB;
+    font-size: calc(2px + 1.5vw);
+    text-align: center;
+    height: 690vh;
+    font-family: Arial, sans-serif;
+}
+
+main p {
+    width: 70%;
+    display: block;
+    margin: auto;
+    color: #5b321b;
+}
+
+main h4{
+    text-align: center;
+    font-style: italic;
+}
+
+main li{
+    margin:2%
+
+}
+
+img {
+    max-width: 50%;
+    padding: 2%;
+    display: block;
+    margin: auto;
+}
+
+h3{
+    text-align: center;
+    margin-bottom:1%;
+    margin-top:0;
+    color: #f69e9e;
+    font-family: "Momo Signature", sans-serif;
+}
+
+.two-columns {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    text-align: left;
+}
+
+.two-columns > div {
+    flex: 1 1 400px;
+    max-width: 600px;
+    background-color: rgba(248, 190, 190, 0.38);
+    border-radius: 12px;
+    padding: 20px;
+    color: #5b321b;
+}
+
